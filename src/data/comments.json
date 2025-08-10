@@ -1,0 +1,23 @@
+[
+  {
+    "id": "c-001",
+    "title": "Пример с форматированием",
+    "author": "user_demo",
+    "tags": ["guide", "markdown"],
+    "content": "Это **жирный** текст и _курсив_.\n\n- Пункт 1\n- Пункт 2\n\nКод: `console.log(\"hello\")`"
+  },
+  {
+    "id": "c-002",
+    "title": "Ссылка и таблица",
+    "author": "user_demo",
+    "tags": ["links", "tables"],
+    "content": "Смотрите [документацию](https://example.com).\n\n| A | B |\n|---|---|\n| 1 | 2 |\n| 3 | 4 |"
+  },
+  {
+    "id": "c-003",
+    "title": "Заголовки и блок кода",
+    "author": "user_demo",
+    "tags": ["code", "headers"],
+    "content": "# Заголовок 1\n\n```ts\nexport const add = (a: number, b: number) => a + b;\n```\n"
+  }
+]
